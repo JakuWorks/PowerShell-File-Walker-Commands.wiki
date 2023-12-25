@@ -2,5 +2,6 @@
 
 ### Main Pages
 - [Installation](https://example.com)
-- [Customization)[https://example.com]
-- (About Us)[https://example.com]
+- [Customization](https://example.com)
+- [About Project](https://example.com)
+- [Feedback](https://example.com)
