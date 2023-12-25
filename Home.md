@@ -1,4 +1,4 @@
-**Welcome to the Documentation of the PowerShell-File-Walker Commands Bundle Project!**
+Welcome to the Documentation of the PowerShell-File-Walker Commands Bundle Project!
 
 ### Wiki Pages
 - [Installation](https://example.com)
