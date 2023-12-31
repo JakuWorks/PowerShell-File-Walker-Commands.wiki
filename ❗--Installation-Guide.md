@@ -12,7 +12,7 @@ The installation process is very simple. To use the commands you have to:
 
 `note: automatically applying the commands will add around 250ms to the loading time of a powershell session`
 
-3. That's it! After applying the commands bundle, you can just use the commands!
+3. That's it! `cda`, `cdf`, `elev`, `unelev`, and all other commands are working now! 
 
 ### Start Reading Here
 
