@@ -12,4 +12,10 @@ The installation process is very simple. To use the commands you have to:
 
 `note: automatically applying the commands will add around 250ms to the loading time of a powershell session`
 
-3. That's it! After applying the commands bundle, you can just use it!
+3. That's it! After applying the commands bundle, you can just use the commands!
+
+Please select one of the two guides below, and choose what type of installation you want. Your options are:
+- Automatic Application - we will use a PowerShell Profile to automatically apply the Commands Bundle for you
+- Manual Application - there will not be any automatic application. You will have to manually apply the commands bundle every time you want to use it
+
+### Guide - Automatic Application Of The Commands Bundle
