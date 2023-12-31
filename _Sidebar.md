@@ -2,8 +2,9 @@
 
 ## [❗ Installation Guide](https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki/%E2%9D%97--Installation-Guide)
 
-- ### hello 1
-- ### hello 2
+- #### hello 1
+
+- #### hello 2
 
 ## [🔧 Customization](https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki/%F0%9F%94%A7-Customization)
 
