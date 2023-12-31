@@ -1,4 +1,4 @@
-#### [Home](https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki)
+### [Home](https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki)
 
 #### [❗ Installation Guide](https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki/%E2%9D%97--Installation-Guide)
 
