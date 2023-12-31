@@ -1,7 +1,7 @@
 <details>
   <summary>
     <a href="https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki">
-      Home
+      <big>Home</big>
     </a>
   </summary>
 </details>
