@@ -10,8 +10,8 @@ If you just want to try out the commands, you could first do manual applications
 
 #### Links:
 
-[Automatic Application Guide](https://example.com)
+[Automatic Application Guide](https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki/Automatic-Application-Guide)
 
-[Automatic Application Guide Summary](https://example.com)  // todo maybe move the summary to the advanced application guide itself or - even better - link to it from here AND the full guide itself
+[Manual Application Guide](https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki/Manual-Application-Guide)
 
-[Manual Application Guide](https://example.com)
+`Both guides have a summary section`
