@@ -17,7 +17,7 @@ In this guide we will use a PowerShell Profile to automatically load the command
       <li>PowerShell-File-Walker.ps1</li>
       <li>
         You can read
-        <a href="">this note</a>
+        <a href="https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki/Why-you-can-ignore-most-of-the-files-in-the-downloaded-.zip-Commands-Bundle-file">this note</a>
         if you want to learn why you can ignore other files
       </li>
     </ul>
