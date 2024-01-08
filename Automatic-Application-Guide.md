@@ -12,7 +12,7 @@ In this guide we will use a PowerShell Profile to automatically load the command
   <li>Locate the downloaded .zip file in your File Explorer</li>
   <li>View the contents of the downloaded .zip file</li>
   <li>
-    <h1></h1>
+    <h6 id="hello!"></h6>
     Drag out these files into an easy-to-access location:
     <ul>
       <li>PowerShell-File-Walker.ps1</li>
