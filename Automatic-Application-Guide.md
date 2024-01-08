@@ -1,36 +1,6 @@
 #### Introduction
 In this guide we will use a PowerShell Profile to automatically load the commands every time a PowerShell Session is launched
 
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-test  
-
-
 #### Steps
 <ol>
   <li>
@@ -42,6 +12,7 @@ test
   <li>Locate the downloaded .zip file in your File Explorer</li>
   <li>View the contents of the downloaded .zip file</li>
   <li>
+    <!-- The below empty anchor element is used as a substitute of an element ID. We wanted to link a certain other wiki page to this Step, but GitHub does not allow <li> elements to have IDs. Instead there is an empty anchor that we link to instead. By linking it is meant to modify the url like this [normal url]#[element id] -->
     <a name="Step-4"></a>
     Drag out these files into an easy-to-access location:
     <ul>
