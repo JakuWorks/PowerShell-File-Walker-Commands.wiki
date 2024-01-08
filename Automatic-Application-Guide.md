@@ -11,7 +11,8 @@ In this guide we will use a PowerShell Profile to automatically load the command
   </li>
   <li>Locate the downloaded .zip file in your File Explorer</li>
   <li>View the contents of the downloaded .zip file</li>
-  <li id="Step-4">
+  <li>
+    <h1></h1>
     Drag out these files into an easy-to-access location:
     <ul>
       <li>PowerShell-File-Walker.ps1</li>
