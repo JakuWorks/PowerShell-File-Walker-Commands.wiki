@@ -16,7 +16,9 @@ In this guide we will use a PowerShell Profile to automatically load the command
     <a name="Step-4"></a>
     Drag out these files into an easy-to-access location:
     <ul>
-      <li>PowerShell-File-Walker.ps1</li>
+      <li>
+        <code>PowerShell-File-Walker.ps1</code>
+      </li>
       <li>
         You can read
         <a href="https://github.com/JakuWorks/PowerShell-File-Walker-Commands/wiki/Why-you-can-ignore-most-of-the-files-in-the-downloaded-.zip-Commands-Bundle-file">this note</a>
